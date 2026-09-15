@@ -18,6 +18,7 @@ public class hashset {
             HashSet<Integer> ls=new HashSet<>();
             ls.add(1);
             ls.add(2);
+
             ls.add(3);
             ls.add(4);
             it = ls.iterator();

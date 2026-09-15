@@ -21,6 +21,8 @@ public class hashmapfreq {
             }
         }
         for(Map.Entry<Integer,Integer> entry :map.entrySet()){System.out.println(entry);
+            // map.keySet
+            //map.
         }
     }
 }

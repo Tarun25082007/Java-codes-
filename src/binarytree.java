@@ -137,6 +137,7 @@ public static treeinfo diaon(Node root){
         treeinfo myinfo = new treeinfo(heigth,maxdia);
         return myinfo;
 }
+
     public static void main(String[] args) {
         int[] nodes = {1, 2, 4, -1, -1, 5,  -1, -1, 3, -1, 6,-1,-1};
         Binarytree tree = new Binarytree();
@@ -154,5 +155,7 @@ public static treeinfo diaon(Node root){
         System.out.println(heigth(root));
         System.out.println(diaon2(root));
         System.out.println(diaon(root).dia);
+        //sum of a particular level
+
     }
 }
